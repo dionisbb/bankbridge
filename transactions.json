@@ -1,0 +1,54 @@
+{
+  "account": {
+    "iban": "XK051212012345678906"
+  },
+  "transactions": {
+    "booked": [
+      {
+        "transactionId": "MOCK0001",
+        "bookingDate": "2026-12-10",
+        "valueDate": "2026-12-10",
+        "transactionAmount": {
+          "currency": "EUR",
+          "amount": "26083.90"
+        },
+        "remittanceInformationUnstructured": "Sammelzahlung Dezember",
+        "debtorName": "School of Fine Art"
+      },
+      {
+        "transactionId": "MOCK0002",
+        "bookingDate": "2026-12-09",
+        "valueDate": "2026-12-09",
+        "transactionAmount": {
+          "currency": "EUR",
+          "amount": "-1191.20"
+        },
+        "remittanceInformationUnstructured": "Rechnung 107207",
+        "creditorName": "Graphic Design Institute"
+      },
+      {
+        "transactionId": "MOCK0003",
+        "bookingDate": "2026-12-09",
+        "valueDate": "2026-12-09",
+        "transactionAmount": {
+          "currency": "EUR",
+          "amount": "1990.00"
+        },
+        "remittanceInformationUnstructured": "Rechnung 103180",
+        "debtorName": "Alpine Ski House"
+      },
+      {
+        "transactionId": "MOCK0004",
+        "bookingDate": "2026-12-08",
+        "valueDate": "2026-12-08",
+        "transactionAmount": {
+          "currency": "EUR",
+          "amount": "-12.50"
+        },
+        "remittanceInformationUnstructured": "Kontofuehrungsgebuehr",
+        "creditorName": "Bank"
+      }
+    ],
+    "pending": []
+  }
+}

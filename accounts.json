@@ -1,0 +1,12 @@
+{
+  "accounts": [
+    {
+      "resourceId": "DE-GIROKONTO",
+      "iban": "XK051212012345678906",
+      "currency": "EUR",
+      "name": "GIROKONTO",
+      "product": "Business current account",
+      "cashAccountType": "CACC"
+    }
+  ]
+}
